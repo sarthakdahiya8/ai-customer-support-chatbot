@@ -1,0 +1,149 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Good day", "Hey", "Hi there", "Good morning", "Good afternoon", "Good evening",
+        "Greetings", "What's up", "How are you", "Howdy", "Hola", "Yo", "Good to see you",
+        "Nice to meet you", "How do you do", "Pleased to meet you", "Welcome", "Salutations"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Greetings! How may I assist you?",
+        "Hello! I'm here to help with your questions."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "See you later", "Goodbye", "Thank you, bye", "Thanks, goodbye",
+        "Farewell", "Take care", "Until next time", "Catch you later", "Adios",
+        "See ya", "Later", "Peace out", "Have a good day", "Talk to you soon",
+        "I'm done", "That's all", "Nothing else", "I'm leaving", "Exit"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Feel free to come back anytime.",
+        "Thank you for contacting us. Goodbye!",
+        "Have a wonderful day! Goodbye!"
+      ]
+    },
+    {
+      "tag": "product_info",
+      "patterns": [
+        "Tell me about your products", "What products do you offer?", "Product information",
+        "What do you sell?", "Show me your products", "Product catalog", "What items are available?",
+        "What's in stock", "Product details", "Item information", "Merchandise", "Inventory",
+        "What can I buy", "Available products", "Product list", "Categories", "What's for sale",
+        "Browse products", "Shopping options", "Product range", "What do you have"
+      ],
+      "responses": [
+        "We offer a wide range of electronics, clothing, home appliances, and books. Would you like information about a specific category?",
+        "Our product catalog includes smartphones, laptops, fashion items, kitchen appliances, and much more. What are you looking for?",
+        "We have thousands of products across multiple categories. Please specify what you're interested in!"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "Check my order status", "Where is my order?", "Order tracking", "Track my package",
+        "When will my order arrive?", "Order delivery status", "My order status",
+        "Where's my package", "Delivery update", "Shipping status", "Order progress",
+        "Has my order shipped", "When will it arrive", "Delivery time", "Package location",
+        "Order number", "Track order", "Find my order", "Order details", "Shipment status"
+      ],
+      "responses": [
+        "I can help you check your order status. Please provide your order number.",
+        "To track your order, I'll need your order number. Can you share it with me?",
+        "Let me help you track your package. What's your order number?"
+      ]
+    },
+    {
+      "tag": "refund",
+      "patterns": [
+        "I want a refund", "How to return an item?", "Return policy", "Cancel my order",
+        "Money back", "Refund request", "Return item", "Get my money back",
+        "Return process", "Refund policy", "Cancel order", "Return merchandise",
+        "Exchange item", "Not satisfied", "Want to return", "Defective product",
+        "Wrong item", "Damaged goods", "Return authorization", "RMA request"
+      ],
+      "responses": [
+        "Our return policy allows returns within 30 days of purchase. Items must be in original condition. Would you like me to start a return request?",
+        "I can help you with returns and refunds. Please provide your order number and reason for return.",
+        "We offer hassle-free returns within 30 days. What item would you like to return?"
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "Shipping information", "How long does shipping take?", "Delivery time",
+        "Shipping cost", "Free shipping", "Express delivery", "Overnight shipping",
+        "Shipping options", "Delivery options", "Fast shipping", "Rush delivery",
+        "Shipping rates", "Delivery charges", "Shipping fees", "When will it ship",
+        "Expedited shipping", "Same day delivery", "Next day delivery", "Standard shipping"
+      ],
+      "responses": [
+        "We offer standard shipping (5-7 business days) and express shipping (2-3 business days). Free shipping is available on orders over $50.",
+        "Shipping times vary: Standard (5-7 days), Express (2-3 days), Overnight (1 day). What would you prefer?",
+        "We provide multiple shipping options to meet your needs. Standard shipping is free on orders over $50."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "Payment methods", "How can I pay?", "Credit card", "PayPal", "Payment options",
+        "Accepted payments", "Payment types", "How to pay", "Billing options",
+        "Debit card", "Apple Pay", "Google Pay", "Payment processing", "Secure payment",
+        "Credit cards accepted", "Payment security", "Checkout options", "Pay with card"
+      ],
+      "responses": [
+        "We accept all major credit cards, PayPal, Apple Pay, and Google Pay for your convenience.",
+        "Payment options include Visa, MasterCard, American Express, PayPal, and digital wallets.",
+        "You can pay using credit cards, debit cards, PayPal, or mobile payment apps."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "Contact information", "How to contact you?", "Customer service", "Phone number",
+        "Email address", "Support hours", "Customer support", "Help desk", "Support team",
+        "Contact details", "Get in touch", "Reach out", "Customer care", "Support contact",
+        "Help line", "Service number", "Support email", "Contact support", "Speak to someone"
+      ],
+      "responses": [
+        "You can reach our customer service at 1-800-123-4567 or email support@company.com. We're available 24/7.",
+        "Our support team is available 24/7 at support@company.com or call 1-800-123-4567.",
+        "Contact us anytime! Phone: 1-800-123-4567, Email: support@company.com"
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What are your hours?", "Store hours", "When are you open?", "Business hours",
+        "Operating hours", "Open times", "Closing time", "What time do you close",
+        "When do you open", "Store schedule", "Business schedule", "Working hours",
+        "Office hours", "Available hours", "Service hours", "Open today"
+      ],
+      "responses": [
+        "Our customer service is available 24/7. Our physical stores are open Monday-Saturday 9AM-9PM, Sunday 10AM-6PM.",
+        "We're here to help 24/7 online! Store hours: Mon-Sat 9AM-9PM, Sun 10AM-6PM.",
+        "Online support is available around the clock. Store locations vary, but typically open 9AM-9PM."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you", "Thanks", "Thank you so much", "I appreciate it", "Thanks for your help",
+        "Much appreciated", "Grateful", "Cheers", "Thanks a lot", "Thank you very much",
+        "Appreciate it", "Thanks for the info", "Thank you for helping", "Great help",
+        "Perfect", "Awesome", "Excellent", "Brilliant", "Wonderful", "Amazing"
+      ],
+      "responses": [
+        "You're welcome! Is there anything else I can help you with?",
+        "Happy to help! Let me know if you need anything else.",
+        "You're very welcome! Feel free to ask if you have more questions."
+      ]
+    }
+  ]
+}

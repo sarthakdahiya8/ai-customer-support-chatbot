@@ -1,0 +1,10 @@
+tensorflow
+flask
+flask-cors
+nltk
+scikit-learn
+numpy
+matplotlib
+pandas
+pickle-mixin
+gunicorn
