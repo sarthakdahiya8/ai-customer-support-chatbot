@@ -37,7 +37,7 @@ A complete end-to-end AI chatbot solution for customer support built with **Tens
 ## ⚡ Setup
 
 ### 1️⃣ Clone Repository
-git clone https://github.com/yourusername/ai-customer-support-chatbot.git
+git clone https://github.com/sarthakdahiya8/ai-customer-support-chatbot.git
 cd ai-customer-support-chatbot
 
 ### 2️⃣ Setup Environment
